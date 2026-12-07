@@ -8,6 +8,8 @@ import { nomeDoMes } from "@/app/lib/utils/format-date";
 
 export interface CuradoriaMensalProps {
   curadoria: Curadoria;
+  /** Título fixo da seção. */
+  titulo?: string;
   /** Texto do link que leva para a curadoria completa. */
   textoChamada?: string;
   /** Para onde o link leva. */
@@ -16,10 +18,11 @@ export interface CuradoriaMensalProps {
 
 /**
  * Seção escura com os cafés da curadoria do mês.
- * Título, fala e autor da fala vêm da curadoria montada pelo administrador.
+ * O título da seção é fixo; tema, fala e autor da fala vêm da curadoria montada pelo administrador.
  */
 export function CuradoriaMensal({
   curadoria,
+  titulo = "Curadoria Mensal",
   textoChamada = "Ver curadoria mensal",
   hrefCuradoria = "/curadoria",
 }: CuradoriaMensalProps) {
@@ -30,7 +33,7 @@ export function CuradoriaMensal({
           {/* Linha 1: título à esquerda, fala (com quem disse) à direita */}
           <div className="grid gap-6 md:grid-cols-[1fr_minmax(0,22rem)] md:items-end md:gap-16">
             <Heading nivel={2} tamanho="lg" id="curadoria-mensal-titulo" className="text-creme">
-              {curadoria.titulo}
+              {titulo}
             </Heading>
 
             <figure className="space-y-2">
@@ -43,11 +46,11 @@ export function CuradoriaMensal({
             </figure>
           </div>
 
-          {/* Linha 2: badge do mês à esquerda, link à direita */}
+          {/* Linha 2: badge da edição (mês + tema) à esquerda, link à direita */}
           <div className="flex flex-wrap items-center justify-between gap-4">
             <span className="inline-flex items-center gap-2 rounded-pill bg-creme/10 px-3 py-1 text-xs font-medium text-creme ring-1 ring-creme/15">
               <span aria-hidden className="size-1.5 rounded-full bg-caramelo" />
-              Edição de {nomeDoMes(curadoria.mes)}
+              Edição de {nomeDoMes(curadoria.mes)} · {curadoria.titulo}
             </span>
 
             <Link
