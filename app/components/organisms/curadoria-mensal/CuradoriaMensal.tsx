@@ -16,7 +16,7 @@ export interface CuradoriaMensalProps {
 
 /**
  * Seção escura com os cafés da curadoria do mês.
- * Título e fala do curador vêm da curadoria montada pelo administrador.
+ * Título, fala e autor da fala vêm da curadoria montada pelo administrador.
  */
 export function CuradoriaMensal({
   curadoria,
@@ -27,7 +27,7 @@ export function CuradoriaMensal({
     <section aria-labelledby="curadoria-mensal-titulo" className="bg-verde-escuro py-16 md:py-20">
       <Container largura="largo" className="space-y-10">
         <div className="space-y-8">
-          {/* Linha 1: título à esquerda, fala do curador à direita */}
+          {/* Linha 1: título à esquerda, fala (com quem disse) à direita */}
           <div className="grid gap-6 md:grid-cols-[1fr_minmax(0,22rem)] md:items-end md:gap-16">
             <Heading nivel={2} tamanho="lg" id="curadoria-mensal-titulo" className="text-creme">
               {curadoria.titulo}
@@ -35,10 +35,10 @@ export function CuradoriaMensal({
 
             <figure className="space-y-2">
               <blockquote className="line-clamp-3 text-sm leading-relaxed text-creme/85">
-                “{curadoria.descricao}”
+                “{curadoria.fala}”
               </blockquote>
               <figcaption className="text-[10px] font-semibold uppercase tracking-[0.15em] text-creme/50">
-                — Curadoria Pingado
+                — {curadoria.autorFala}
               </figcaption>
             </figure>
           </div>

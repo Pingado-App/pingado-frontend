@@ -62,7 +62,10 @@ export interface CuradoriaDTO {
   /** "AAAA-MM" */
   mesReferencia: string;
   tema: string;
+  /** Fala curta exibida entre aspas na home. */
   textoCurador: string;
+  /** Quem disse a fala (null = equipe do Pingado). */
+  autorFala: string | null;
   imagemCapaUrl: string | null;
   status: string;
   publicadaEm: string | null;

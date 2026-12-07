@@ -58,7 +58,8 @@ export function paraCuradoria(dto: CuradoriaDTO): Curadoria {
     mes,
     ano,
     titulo: dto.tema,
-    descricao: dto.textoCurador,
+    fala: dto.textoCurador,
+    autorFala: dto.autorFala?.trim() || "Equipe Pingado",
     imagemCapa: dto.imagemCapaUrl,
     cafes: dto.cafes.map((cafe) => paraCafe(cafe)),
   };

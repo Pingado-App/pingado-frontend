@@ -11,8 +11,10 @@ export interface Curadoria {
   ano: number;
   /** Tema da edição, escrito pelo administrador. */
   titulo: string;
-  /** Texto do curador apresentando a edição. */
-  descricao: string;
+  /** Fala curta (até 140 caracteres), exibida entre aspas. */
+  fala: string;
+  /** Quem disse a fala, ex.: "Seu Ademir, Sítio Pico da Bandeira". */
+  autorFala: string;
   imagemCapa: string | null;
   cafes: Cafe[];
 }
