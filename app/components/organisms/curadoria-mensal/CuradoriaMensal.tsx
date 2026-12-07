@@ -10,13 +10,15 @@ import { formatarEdicao } from "@/app/lib/utils/format-date";
 
 export interface CuradoriaMensalProps {
   curadoria: Curadoria;
+  /** Texto do botão que leva para a curadoria completa. */
+  textoChamada?: string;
 }
 
 /**
  * Seção escura com os cafés da curadoria do mês.
  * Todos os textos vêm da curadoria montada pelo administrador.
  */
-export function CuradoriaMensal({ curadoria }: CuradoriaMensalProps) {
+export function CuradoriaMensal({ curadoria, textoChamada = "Ver curadoria completa" }: CuradoriaMensalProps) {
   return (
     <section aria-labelledby="curadoria-mensal-titulo" className="bg-verde-escuro py-20 md:py-28">
       <Container largura="largo" className="space-y-12">
@@ -47,7 +49,7 @@ export function CuradoriaMensal({ curadoria }: CuradoriaMensalProps) {
         {/* Chamada para a página da curadoria completa */}
         <div className="flex justify-center">
           <Button variant="secundario" size="lg" iconeDireita={<ArrowRight className="size-5" />}>
-            {curadoria.textoChamada}
+            {textoChamada}
           </Button>
         </div>
       </Container>

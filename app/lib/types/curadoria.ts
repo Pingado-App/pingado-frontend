@@ -9,11 +9,10 @@ export interface Curadoria {
   /** Mês da edição (1 = janeiro, 12 = dezembro). */
   mes: number;
   ano: number;
-  /** Título da seção, escrito pelo administrador. */
+  /** Tema da edição, escrito pelo administrador. */
   titulo: string;
-  /** Texto de apresentação da edição. */
+  /** Texto do curador apresentando a edição. */
   descricao: string;
-  /** Texto do botão que leva para a página da curadoria completa. */
-  textoChamada: string;
+  imagemCapa: string | null;
   cafes: Cafe[];
 }

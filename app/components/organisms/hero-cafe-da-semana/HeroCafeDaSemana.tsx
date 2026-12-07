@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { ArrowRight, Package } from "lucide-react";
 import { Button } from "@/app/components/atoms/buttons/Button";
 import { Container } from "@/app/components/atoms/container/Container";
@@ -7,18 +6,28 @@ import { Heading } from "@/app/components/atoms/heading/Heading";
 import { Text } from "@/app/components/atoms/text/Text";
 import { CoffeeMeta } from "@/app/components/molecules/coffee-meta/CoffeeMeta";
 import { TastingNotes } from "@/app/components/molecules/tasting-notes/TastingNotes";
-import type { Cafe } from "@/app/lib/types/cafe";
+import type { CafeDaSemana } from "@/app/lib/types/cafe";
+import { formatarDiaEMes } from "@/app/lib/utils/format-date";
 
 export interface HeroCafeDaSemanaProps {
-  cafe: Cafe;
+  destaque: CafeDaSemana;
   /** Foto de fundo (mão segurando o café). Se o arquivo não existir, fica só o fundo escuro. */
   imagemFundo?: string;
 }
 
 export function HeroCafeDaSemana({
-  cafe,
+  destaque,
   imagemFundo = "/images/hero-cafe-da-semana.png",
 }: HeroCafeDaSemanaProps) {
+  const { cafe } = destaque;
+
+  // Só mostra as informações que existem (a pontuação, por exemplo, é opcional no back)
+  const informacoes = [
+    { rotulo: "Origem", valor: `${cafe.origem}, ${cafe.regiao}` },
+    { rotulo: "Torra", valor: cafe.torra },
+    ...(cafe.pontuacao != null ? [{ rotulo: "Pontuação", valor: `${cafe.pontuacao} pts` }] : []),
+  ];
+
   return (
     <section
       aria-labelledby="hero-cafe-da-semana-titulo"
@@ -39,28 +48,23 @@ export function HeroCafeDaSemana({
         <div className="max-w-xl space-y-7">
           <div className="flex items-center gap-3">
             <span className="h-px w-10 bg-caramelo" aria-hidden />
-            <Eyebrow tom="claro">Café da semana · {cafe.edicao}</Eyebrow>
+            <Eyebrow tom="claro">Café da semana · {formatarDiaEMes(destaque.semanaInicio)}</Eyebrow>
           </div>
 
           <div className="space-y-4">
             <Heading nivel={1} id="hero-cafe-da-semana-titulo" className="text-creme">
               {cafe.nome}
             </Heading>
-            <Text tamanho="lg" tom="claro" className="text-creme/85">
-              {cafe.descricao}
-            </Text>
+            {cafe.descricao && (
+              <Text tamanho="lg" tom="claro" className="text-creme/85">
+                {cafe.descricao}
+              </Text>
+            )}
           </div>
 
           <TastingNotes notas={cafe.notasSensoriais} tom="claro" />
 
-          <CoffeeMeta
-            tom="claro"
-            itens={[
-              { rotulo: "Origem", valor: `${cafe.origem}, ${cafe.regiao}` },
-              { rotulo: "Torra", valor: cafe.torra },
-              { rotulo: "Pontuação", valor: `${cafe.pontuacao} pts` },
-            ]}
-          />
+          <CoffeeMeta tom="claro" itens={informacoes} />
 
           <div className="flex flex-wrap gap-3 pt-2">
             <Button variant="secundario" size="lg" iconeEsquerda={<Package className="size-5" />}>
