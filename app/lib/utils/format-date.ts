@@ -31,3 +31,12 @@ export function formatarEdicao(mes: number, ano: number): string {
   const nomeMes = new Date(ano, mes - 1, 15, 12).toLocaleDateString("pt-BR", { month: "long" });
   return `Edição de ${nomeMes} de ${ano}`;
 }
+
+/**
+ * Nome do mês com a primeira letra maiúscula.
+ * Ex.: 9 -> "Setembro"
+ */
+export function nomeDoMes(mes: number): string {
+  const nome = new Date(2026, mes - 1, 15, 12).toLocaleDateString("pt-BR", { month: "long" });
+  return nome.charAt(0).toUpperCase() + nome.slice(1);
+}
