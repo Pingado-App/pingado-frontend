@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/*
+ * Paleta e tokens da marca Pingado.
+ * Tudo que é cor, fonte ou raio da marca fica aqui — os componentes
+ * usam só as classes geradas (bg-creme, text-cafe, font-display...).
+ */
+@theme {
+  /* Cores base */
+  --color-creme: #f5efe6;
+  --color-creme-escuro: #e9dfd0;
+  --color-cafe: #3b2418;
+  --color-cafe-claro: #6b4a38;
+  --color-verde: #1f3a2e;
+  --color-verde-escuro: #14261e;
+  --color-verde-claro: #3e6b55;
+  --color-caramelo: #c8893b;
+  --color-caramelo-escuro: #a86f2a;
+
+  /* Neutros */
+  --color-tinta: #1c1714;
+  --color-cinza: #7a6f66;
+  --color-borda: #d9cdbd;
+
+  /* Feedback */
+  --color-sucesso: #3e6b55;
+  --color-erro: #a8432f;
+
+  /* Fontes (variáveis vêm do next/font no layout.tsx) */
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+
+  /* Raios */
+  --radius-pill: 999px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-creme);
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
