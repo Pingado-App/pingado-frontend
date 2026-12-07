@@ -34,7 +34,7 @@ export function CuradoriaMensal({
             </Heading>
 
             <figure className="space-y-2">
-              <blockquote className="line-clamp-4 text-sm leading-relaxed text-creme/85">
+              <blockquote className="line-clamp-3 text-sm leading-relaxed text-creme/85">
                 “{curadoria.descricao}”
               </blockquote>
               <figcaption className="text-[10px] font-semibold uppercase tracking-[0.15em] text-creme/50">
