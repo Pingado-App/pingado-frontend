@@ -12,7 +12,7 @@ export interface Cafe {
   origem: string;
   /** Estado (ex.: "PR"). */
   regiao: string;
-  torra: "Clara" | "Média" | "Média-escura" | "Escura";
+  torra: "Clara" | "Média-clara" | "Média" | "Média-escura" | "Escura";
   notasSensoriais: string[];
   /** Pontuação SCA (0–100). Pode não ter sido informada. */
   pontuacao: number | null;

@@ -19,6 +19,7 @@ import type { Usuario } from "@/app/lib/types/usuario";
 
 const torras: Record<NivelTorraDTO, Cafe["torra"]> = {
   CLARA: "Clara",
+  MEDIA_CLARA: "Média-clara",
   MEDIA: "Média",
   MEDIA_ESCURA: "Média-escura",
   ESCURA: "Escura",

@@ -4,7 +4,7 @@
  * os services convertem para os tipos do front em app/lib/types.
  */
 
-export type NivelTorraDTO = "CLARA" | "MEDIA" | "MEDIA_ESCURA" | "ESCURA";
+export type NivelTorraDTO = "CLARA" | "MEDIA_CLARA" | "MEDIA" | "MEDIA_ESCURA" | "ESCURA";
 export type StatusAssinaturaDTO = "AGUARDANDO_PAGAMENTO" | "ATIVA" | "PAUSADA" | "CANCELADA";
 export type StatusPedidoDTO =
   | "AGUARDANDO_PAGAMENTO"
