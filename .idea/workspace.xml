@@ -4,265 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="caa847bd-824a-4d96-9c37-a639b394b135" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/public/images/hero-cafe-da-semana.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/.env_20260922210335.local" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/.env_20260922210346.local" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/.env_20260922210718.local" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Footer_20260922193720.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Footer_20260922193733.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Footer_20260922195249.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922193714.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922193717.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922195200.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922195546.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922195559.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922195620.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922195629.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/layout/Header_20260922195631.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922205225.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922205243.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922205250.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922210159.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922210944.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211005.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211007.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211008.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211041.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211202.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211211.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211857.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260922211946.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923205807.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923205809.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923205827.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923205829.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923205847.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210232.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210233.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210236.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210240.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210244.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210246.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210248.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210255.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210306.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210308.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210321.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210323.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210326.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210329.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210334.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210339.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210343.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210348.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210353.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210355.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210356.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210358.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210405.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210411.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210423.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210425.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210429.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Curadoria_20260923210431.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Dados_20260922202932.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Dados_20260922202935.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Dados_20260922203904.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922192434.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922193835.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922193836.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922193840.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922193843.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922193845.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922195218.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922195729.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922195805.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922195808.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922195811.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922195813.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922195815.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200428.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200433.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200448.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200452.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200503.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200511.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200552.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200558.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200559.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922200601.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922201927.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922201946.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922201948.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922201953.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922202000.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922202004.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922202007.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922202010.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922202014.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922203016.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922203025.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922203027.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Hero_20260922203030.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922192434.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922195242.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922202407.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922202944.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922203427.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922203430.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922203434.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922203436.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922203438.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260922203442.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260923210701.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260923210704.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260923210710.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260923210713.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260923210720.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/sections/Processo_20260923210724.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Badge_20260922193450.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Badge_20260922193454.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Button_20260922192434.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Button_20260922193141.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Button_20260922193348.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Button_20260922195235.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Card_20260922193436.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Card_20260922193439.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Input_20260922193510.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Input_20260922193513.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Loading_20260922193501.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Loading_20260922193504.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Text_20260922192434.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Text_20260922193427.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Title_20260922193411.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/components/ui/Title_20260922193416.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/globals_20260922192434.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/globals_20260922203358.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922192434.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202723.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202731.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202736.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202741.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202745.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202753.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202801.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202803.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202805.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202818.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202824.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/layout_20260922202827.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922192434.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922193922.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922193926.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922193928.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922193932.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922193935.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195308.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195312.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195314.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195318.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195326.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195353.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195356.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195357.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922195400.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202835.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202839.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202846.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202848.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202849.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202851.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202858.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922202902.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922203232.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922203233.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922203236.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922203238.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922203242.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922203245.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922210224.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922210227.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/page_20260922210229.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210132.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210143.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210505.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210550.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210557.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210559.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210603.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210605.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210615.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210620.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210623.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922210624.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922211128.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922211131.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260922211137.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260923180750.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/services/coffeeService_20260923204308.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/types/Coffee_20260922210056.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/types/Coffee_20260923205754.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/types/Coffee_20260923205757.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/types/Coffees_20260922210051.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/app/types/Coffees_20260922210057.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/next.config_20260922192434.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.history/pingado-next/next.config_20260922211647.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/API/db.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Script/app.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Style/style.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Style/variables.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/AGENTS.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/Icons/PingadoLogo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/Image/ChatGPT Image 17 de jul. de 2026, 18_10_49.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/Image/CoffeePlantationImage.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/Image/Gemini_Generated_Image_x6xkiwx6xkiwx6xk.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/Image/PingadoBackground.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/Image/SignatureBackground.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/Image/andre-taissin-6s1dy5J-FNw-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/SVG/BrasilPingado.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/SVG/Brazil_location_map.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/SVG/Brazil_location_map.svg.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/Assets/SVG/Brazilian_States_model.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/CLAUDE.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/layout/AuthLayout.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/layout/Footer.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/layout/Header.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/sections/Curadoria.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/sections/Dados.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/sections/Hero.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/sections/Processo.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/ui/Badge.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/ui/Button.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/ui/Card.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/ui/Input.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/ui/Loading.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/ui/Text.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/components/ui/Title.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/globals.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/layout.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/login/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/services/coffeeService.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/app/types/Coffee.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/eslint.config.mjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/next.config.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/package-lock.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/postcss.config.mjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/public/CoffeePlantationImage.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/public/PingadoBackground.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/public/file.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/public/globe.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/public/next.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/public/vercel.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/public/window.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pingado-next/tsconfig.json" beforeDir="false" />
-    </list>
+    <list default="true" id="caa847bd-824a-4d96-9c37-a639b394b135" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -273,67 +15,67 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.646176415318759" />
-      <entry key="MS500" value="1.9228960633278112" />
-      <entry key="S2" value="3.4989575245287923" />
-      <entry key="S5" value="7.216660108875529" />
-      <entry key="S10" value="10.64553048031767" />
-      <entry key="S30" value="15.010048033841688" />
-      <entry key="S60" value="17.155924919304773" />
-      <entry key="M2" value="19.498181723872428" />
-      <entry key="M5" value="26.075088738206325" />
-      <entry key="M10" value="33.197788911203475" />
-      <entry key="M15" value="36.97182258435391" />
-      <entry key="M30" value="41.80209646546507" />
-      <entry key="H1" value="44.70730156510929" />
-      <entry key="H2" value="46.30202970185267" />
-      <entry key="H4" value="47.1376884624738" />
-      <entry key="D1" value="47.85439365216179" />
-      <entry key="W1" value="47.97915237377252" />
+      <entry key="MS100" value="1.0625120647802802" />
+      <entry key="MS500" value="1.9243180682694971" />
+      <entry key="S2" value="3.4912299899807873" />
+      <entry key="S5" value="4.3114325354493115" />
+      <entry key="S10" value="4.802834746377231" />
+      <entry key="S30" value="5.44098169302642" />
+      <entry key="S60" value="5.824226205137058" />
+      <entry key="M2" value="7.409341706012536" />
+      <entry key="M5" value="13.49638696740965" />
+      <entry key="M10" value="20.94519649057757" />
+      <entry key="M15" value="27.21710917370577" />
+      <entry key="M30" value="42.77604872019549" />
+      <entry key="H1" value="65.91369457707238" />
+      <entry key="H2" value="92.5494535777603" />
+      <entry key="H4" value="114.68352349941944" />
+      <entry key="D1" value="140.70131691933085" />
+      <entry key="W1" value="146.0745089480022" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="9.197931724415425E-100" />
-      <entry key="S5" value="2.4292715979492966E-40" />
-      <entry key="S10" value="1.558612074234413E-20" />
-      <entry key="S30" value="2.4979247173491366E-7" />
-      <entry key="S60" value="4.997924286490479E-4" />
-      <entry key="M2" value="0.02235603785667414" />
-      <entry key="M5" value="0.21865425572154193" />
-      <entry key="M10" value="0.46760480720533865" />
-      <entry key="M15" value="0.6024476456602514" />
-      <entry key="M30" value="0.776175009685478" />
-      <entry key="H1" value="0.8810079509774462" />
-      <entry key="H2" value="0.9386202378904074" />
-      <entry key="H4" value="0.9688241522022495" />
-      <entry key="D1" value="0.9947352149773926" />
-      <entry key="W1" value="0.9992461852841483" />
+      <entry key="MS500" value="2.1746974988058685E-239" />
+      <entry key="S2" value="2.1899875204583604E-60" />
+      <entry key="S5" value="1.608444218856189E-24" />
+      <entry key="S10" value="1.6931073737610647E-12" />
+      <entry key="S30" value="2.6176128207712886E-4" />
+      <entry key="S60" value="0.03673433028798531" />
+      <entry key="M2" value="0.460749351832856" />
+      <entry key="M5" value="2.1516962736299035" />
+      <entry key="M10" value="3.766667221943653" />
+      <entry key="M15" value="4.8032005944895175" />
+      <entry key="M30" value="6.937695338372784" />
+      <entry key="H1" value="9.338863378253208" />
+      <entry key="H2" value="11.473705254730499" />
+      <entry key="H4" value="12.99732877839206" />
+      <entry key="D1" value="14.624849886558717" />
+      <entry key="W1" value="14.945264364383414" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5616298533980664" />
-      <entry key="MS500" value="1.902968086985764" />
-      <entry key="S2" value="3.4910043466681406" />
-      <entry key="S5" value="7.210128760947012" />
-      <entry key="S10" value="10.640051253769789" />
-      <entry key="S30" value="15.00702292362564" />
-      <entry key="S60" value="17.154583442046203" />
-      <entry key="M2" value="19.519034155658264" />
-      <entry key="M5" value="26.291443553706838" />
-      <entry key="M10" value="33.66317989553256" />
-      <entry key="M15" value="37.57241008994343" />
-      <entry key="M30" value="42.57709371020012" />
-      <entry key="H1" value="45.58764584934536" />
-      <entry key="H2" value="47.24029754872767" />
-      <entry key="H4" value="48.106331029197975" />
-      <entry key="D1" value="48.84909783213574" />
-      <entry key="W1" value="48.97839410631411" />
+      <entry key="MS100" value="0.7678817057801516" />
+      <entry key="MS500" value="1.7695809004038114" />
+      <entry key="S2" value="3.424058861240486" />
+      <entry key="S5" value="4.279253910408661" />
+      <entry key="S10" value="4.784897371884659" />
+      <entry key="S30" value="5.434263664896763" />
+      <entry key="S60" value="5.854363705485561" />
+      <entry key="M2" value="7.851699136377272" />
+      <entry key="M5" value="15.617375256287941" />
+      <entry key="M10" value="24.685777391431277" />
+      <entry key="M15" value="31.99864890300536" />
+      <entry key="M30" value="49.69846349868797" />
+      <entry key="H1" value="75.2421062248941" />
+      <entry key="H2" value="104.01658227278187" />
+      <entry key="H4" value="127.67706883526712" />
+      <entry key="D1" value="155.3254473927919" />
+      <entry key="W1" value="161.0196680380716" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3N7zgG8dMMf26scPpdLjC6IKVHj" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -349,6 +91,8 @@
     "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
     "javascript.preferred.runtime.type.id": "node",
+    "js.debugger.nextJs.config.created.client": "true",
+    "js.debugger.nextJs.config.created.server": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -356,13 +100,28 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "C:\\Users\\danie\\WebstormProjects\\pingado-frontend\\node_modules\\typescript\\lib"
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2026.2.4\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\danie\WebstormProjects\pingado-frontend\public\images" />
     </key>
+  </component>
+  <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
+      <method v="2" />
+    </configuration>
+    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -379,6 +138,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796613002980</updated>
       <workItem from="1796613004020" duration="1678000" />
+      <workItem from="1796646453881" duration="5246000" />
     </task>
     <servers />
   </component>

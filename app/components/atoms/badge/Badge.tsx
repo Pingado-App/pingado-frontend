@@ -1,7 +1,7 @@
 import type { HTMLAttributes } from "react";
 import { cn } from "@/app/lib/utils/cn";
 
-type BadgeVariant = "neutro" | "verde" | "caramelo" | "escuro";
+type BadgeVariant = "neutro" | "verde" | "caramelo" | "escuro" | "solido";
 
 export interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
   variant?: BadgeVariant;
@@ -12,6 +12,7 @@ const variantes: Record<BadgeVariant, string> = {
   verde: "bg-verde/10 text-verde",
   caramelo: "bg-caramelo/15 text-caramelo-escuro",
   escuro: "bg-tinta text-creme",
+  solido: "bg-verde text-creme",
 };
 
 /** Etiqueta curta: nota de degustação, região, "Edição de dezembro"... */

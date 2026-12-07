@@ -2,12 +2,13 @@ import type { HTMLAttributes } from "react";
 import { cn } from "@/app/lib/utils/cn";
 
 export interface EyebrowProps extends HTMLAttributes<HTMLSpanElement> {
-  tom?: "caramelo" | "verde" | "claro";
+  tom?: "caramelo" | "verde" | "escuro" | "claro";
 }
 
 const tons = {
   caramelo: "text-caramelo-escuro",
   verde: "text-verde-claro",
+  escuro: "text-cafe",
   claro: "text-creme/80",
 };
 

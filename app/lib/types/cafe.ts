@@ -6,7 +6,7 @@ export interface Cafe {
   descricao: string;
   origem: string;
   regiao: string;
-  torra: "Clara" | "Média" | "Média-escura" | "Escura";
+  torra: "Clara" | "Média-clara" | "Média" | "Média-escura" | "Escura";
   notasSensoriais: string[];
   /** Pontuação SCA (0–100). */
   pontuacao: number;

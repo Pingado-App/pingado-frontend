@@ -76,23 +76,6 @@ export function HeroCafeDaSemana({
             </Button>
           </div>
         </div>
-
-        {/* Pacote do café — só em telas maiores, para não poluir o mobile */}
-        <div className="relative hidden justify-self-end md:block">
-          <div className="relative w-64 rotate-3 overflow-hidden rounded-3xl bg-creme shadow-2xl shadow-black/40 ring-1 ring-creme/20 lg:w-72">
-            <Image
-              src={cafe.imagemPacote}
-              alt={`Pacote do café ${cafe.nome}`}
-              width={709}
-              height={921}
-              priority
-              className="h-auto w-full"
-            />
-          </div>
-          <span className="absolute -left-6 bottom-8 -rotate-6 rounded-pill bg-caramelo px-4 py-2 text-sm font-semibold text-tinta shadow-lg">
-            {cafe.pesoGramas} g
-          </span>
-        </div>
       </Container>
     </section>
   );
