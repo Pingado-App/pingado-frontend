@@ -14,6 +14,7 @@ interface MinhaAssinaturaProps {
 
 // Cada status tem um texto e uma cor de badge (evita um monte de if)
 const statusConfig: Record<StatusAssinatura, { rotulo: string; variant: BadgeProps["variant"] }> = {
+  AGUARDANDO_PAGAMENTO: { rotulo: "Aguardando pagamento", variant: "caramelo" },
   ATIVA: { rotulo: "Ativa", variant: "solido" },
   PAUSADA: { rotulo: "Pausada", variant: "caramelo" },
   CANCELADA: { rotulo: "Cancelada", variant: "neutro" },
@@ -59,14 +60,16 @@ export function MinhaAssinatura({ assinatura }: MinhaAssinaturaProps) {
 
           {/* Lado direito: próxima entrega e andamento do pedido */}
           <div className="space-y-5">
-            <div className="flex items-baseline gap-4">
-              <Text as="span" tamanho="sm">
-                Sua próxima entrega
-              </Text>
-              <span className="font-display text-3xl text-verde">
-                {formatarDiaMesCurto(assinatura.proximaEntrega)}
-              </span>
-            </div>
+            {assinatura.proximaRenovacao && (
+              <div className="flex items-baseline gap-4">
+                <Text as="span" tamanho="sm">
+                  Sua próxima caixa
+                </Text>
+                <span className="font-display text-3xl text-verde">
+                  {formatarDiaMesCurto(assinatura.proximaRenovacao)}
+                </span>
+              </div>
+            )}
 
             {pedidoAtual ? (
               <OrderTracker etapaAtual={pedidoAtual.etapa} />
