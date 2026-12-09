@@ -1,6 +1,7 @@
 import type {
   AssinaturaDTO,
   CafeDaSemanaDTO,
+  CaixaParaAvaliarDTO,
   CafeResumoDTO,
   CuradoriaDTO,
   NivelTorraDTO,
@@ -8,8 +9,10 @@ import type {
   UsuarioDTO,
 } from "@/app/lib/api/dto";
 import type { Assinatura, EtapaPedido, PedidoAtual } from "@/app/lib/types/assinatura";
+import type { CaixaParaAvaliar } from "@/app/lib/types/avaliacao";
 import type { Cafe, CafeDaSemana } from "@/app/lib/types/cafe";
 import type { Curadoria } from "@/app/lib/types/curadoria";
+import type { FazendaParceira } from "@/app/lib/types/fazenda";
 import type { Usuario } from "@/app/lib/types/usuario";
 
 /*
@@ -104,4 +107,43 @@ export function paraAssinatura(
 
 export function paraUsuario(dto: UsuarioDTO): Usuario {
   return { id: dto.id, nome: dto.nome, email: dto.email, perfil: dto.perfil };
+}
+
+export function paraCaixaParaAvaliar(dto: CaixaParaAvaliarDTO): CaixaParaAvaliar {
+  // "2026-11-28T14:03:00" -> 11
+  const mes = dto.entregueEm ? Number(dto.entregueEm.slice(5, 7)) : null;
+  return {
+    pedidoId: dto.pedidoId,
+    mes: mes && mes >= 1 && mes <= 12 ? mes : null,
+    quantidadePacotes: dto.quantidadePacotes,
+    itens: dto.itens.map((item) => ({ cafe: paraCafe(item.cafe), quantidade: item.quantidade, nota: item.nota })),
+  };
+}
+
+/**
+ * Fazendas dos cafés da curadoria, sem repetir (a primeira ocorrência define o café "na sua xícara").
+ * As parceiras vêm antes das fazendas da casa.
+ */
+export function paraFazendasParceiras(cafes: CafeResumoDTO[]): FazendaParceira[] {
+  const porSlug = new Map<string, FazendaParceira & { daCasa: boolean }>();
+
+  for (const cafe of cafes) {
+    const f = cafe.fazenda;
+    if (porSlug.has(f.slug)) continue;
+    porSlug.set(f.slug, {
+      id: f.id,
+      nome: f.nome,
+      slug: f.slug,
+      cidade: f.cidade,
+      regiao: f.regiao,
+      estado: f.estado,
+      fotoUrl: f.fotoUrl,
+      cafeNaXicara: cafe.nome,
+      daCasa: f.daCasa,
+    });
+  }
+
+  return [...porSlug.values()]
+    .sort((a, b) => Number(a.daCasa) - Number(b.daCasa))
+    .map(({ daCasa: _daCasa, ...fazenda }) => fazenda);
 }

@@ -144,3 +144,30 @@ export interface ErroDTO {
   mensagem: string;
   campos?: Record<string, string>;
 }
+
+/** Um café da última caixa entregue (GET /api/v1/avaliacoes/ultima-caixa). */
+export interface ItemParaAvaliarDTO {
+  cafe: CafeResumoDTO;
+  /** Pacotes desse café na caixa. */
+  quantidade: number;
+  /** Nota já dada (1–5) ou null se ainda não avaliou. */
+  nota: number | null;
+}
+
+export interface CaixaParaAvaliarDTO {
+  pedidoId: number;
+  numero: string;
+  /** "AAAA-MM-DDTHH:mm:ss" */
+  entregueEm: string | null;
+  quantidadePacotes: number;
+  itens: ItemParaAvaliarDTO[];
+}
+
+/** Resposta do PUT /api/v1/avaliacoes. */
+export interface AvaliacaoDTO {
+  id: number;
+  pedidoId: number;
+  cafeId: number;
+  nota: number;
+  comentario: string | null;
+}
