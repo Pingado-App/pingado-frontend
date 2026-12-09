@@ -3,6 +3,7 @@ import { DescubraSeuCafe } from "@/app/components/organisms/descubra-seu-cafe/De
 import { Footer } from "@/app/components/organisms/footer/Footer";
 import { Header } from "@/app/components/organisms/header/Header";
 import { SecaoCafeDaSemana, SecaoCafeDaSemanaCarregando } from "./secoes/SecaoCafeDaSemana";
+import { SecaoHeader } from "./secoes/SecaoHeader";
 import { SecaoCuradoriaMensal, SecaoCuradoriaMensalCarregando } from "./secoes/SecaoCuradoriaMensal";
 import { SecaoMinhaAssinatura, SecaoMinhaAssinaturaCarregando } from "./secoes/SecaoMinhaAssinatura";
 
@@ -14,7 +15,10 @@ import { SecaoMinhaAssinatura, SecaoMinhaAssinaturaCarregando } from "./secoes/S
 export default function InicioClientePage() {
   return (
     <>
-      <Header tom="claro" sobreposto pacotesNaCaixa={0} />
+      {/* Enquanto a sessão é consultada, aparece o header de visitante */}
+      <Suspense fallback={<Header tom="claro" sobreposto />}>
+        <SecaoHeader tom="claro" sobreposto />
+      </Suspense>
       <main>
         <Suspense fallback={<SecaoCafeDaSemanaCarregando />}>
           <SecaoCafeDaSemana />

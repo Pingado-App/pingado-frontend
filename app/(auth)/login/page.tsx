@@ -1,38 +1,39 @@
 import { Suspense } from "react";
 import { Heading } from "@/app/components/atoms/heading/Heading";
-import { Logo } from "@/app/components/atoms/logo/Logo";
 import { Text } from "@/app/components/atoms/text/Text";
 import { LoginForm } from "@/app/components/organisms/login-form/LoginForm";
+import { destinoSeguro } from "@/app/lib/utils/destino-seguro";
 
-/**
- * Página de login provisória — o visual definitivo vem do Figma.
- * O formulário usa o destino da URL (?de=/assinaturas), por isso fica dentro de Suspense.
- */
-export default function LoginPage({ searchParams }: { searchParams: Promise<{ de?: string }> }) {
+type Props = { searchParams: Promise<{ de?: string }> };
+
+export default function LoginPage({ searchParams }: Props) {
   return (
-    <main className="flex min-h-svh items-center justify-center px-5 py-16">
-      <div className="w-full max-w-sm space-y-8">
-        <div className="space-y-3 text-center">
-          <Logo href="/" tamanho="lg" />
-          <Heading nivel={1} tamanho="md" className="text-cafe">
-            Entrar
-          </Heading>
-          <Text tamanho="sm" tom="suave">
-            Acompanhe sua assinatura e monte sua caixa.
-          </Text>
-        </div>
-
-        <Suspense>
-          <FormularioComDestino searchParams={searchParams} />
-        </Suspense>
+    <div className="space-y-8">
+      <div className="space-y-2">
+        <Heading nivel={1} tamanho="md" className="text-cafe">
+          Que bom te ver de novo
+        </Heading>
+        <Text tamanho="sm" tom="suave">
+          Entre para acompanhar sua assinatura e montar sua caixa.
+        </Text>
       </div>
-    </main>
+
+      {/* O destino vem da URL (?de=/assinaturas), por isso fica dentro de Suspense */}
+      <Suspense>
+        <FormularioComDestino searchParams={searchParams} />
+      </Suspense>
+
+      {/* Atalho só em desenvolvimento: o back cria esse cliente sozinho no perfil dev */}
+      {process.env.NODE_ENV === "development" && (
+        <div className="rounded-xl border border-dashed border-borda px-4 py-3 text-xs text-cinza">
+          <span className="font-semibold text-tinta">Conta de teste:</span> cliente@pingado.dev · Cafe@1234
+        </div>
+      )}
+    </div>
   );
 }
 
-async function FormularioComDestino({ searchParams }: { searchParams: Promise<{ de?: string }> }) {
+async function FormularioComDestino({ searchParams }: Props) {
   const { de } = await searchParams;
-  // Só aceita caminhos internos, para ninguém usar o login para mandar o usuário para outro site
-  const destino = de?.startsWith("/") && !de.startsWith("//") ? de : "/";
-  return <LoginForm destino={destino} />;
+  return <LoginForm destino={destinoSeguro(de)} />;
 }
